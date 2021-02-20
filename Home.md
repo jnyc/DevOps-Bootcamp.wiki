@@ -5,3 +5,7 @@ I recently enrolled into Cloud Native DevOps Bootcamp by CloudSkills.io. It's a 
 Throughout my 10 weeks I will be documenting labs, notes and lectures. I am not great at documenting but I am hoping this experience will help with that.
 
 # Here we go
+
+* [Week 1: DevOps Fundamental Skill w-Projects](https://github.com/jnyc/DevOps-Bootcamp/wiki/Week-1:-DevOps-Fundamental-Skill-w--Projects)
+* [Week 2: Scripting Like a Developer w-Project](www.google.com)
+
