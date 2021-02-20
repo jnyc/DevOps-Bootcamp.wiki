@@ -1,3 +1,5 @@
+02.10.2021
+
 # Lecture
 The lecture for week one of the bootcamp covered fundamental DevOps skills and behaviours.
 
