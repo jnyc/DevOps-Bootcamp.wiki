@@ -7,5 +7,5 @@ Throughout my 10 weeks I will be documenting labs, notes and lectures. I am not 
 # Here we go
 
 * [Week 1: DevOps Fundamental Skill w-Projects](https://github.com/jnyc/DevOps-Bootcamp/wiki/Week-1:-DevOps-Fundamental-Skill-w--Projects)
-* [Week 2: Scripting Like a Developer w-Project](www.google.com)
+* [Week 2: Scripting Like a Developer w-Project](https://github.com/jnyc/DevOps-Bootcamp/wiki/Week-2:-Scripting-Like-a-Developer-w-Projects)
 
